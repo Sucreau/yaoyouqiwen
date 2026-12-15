@@ -1,0 +1,44 @@
+@font-face{font-family:Xiao;src:url(fonts/站酷小薇.otf)}
+@font-face{font-family:Han;font-weight:100 900;src:url(fonts/思源黑体.otf)}
+@font-face{font-family:Wen;src:url(fonts/霞鹜文楷.ttf)}
+body,body.kids{--serif:Xiao;font-family:Han;font-weight:400}
+body *:not(svg){font-family:Han!important}
+body :is(h1,h2,h3,.isleTitle,#caption b,header strong,.controls button):not(svg){font-family:Xiao!important;font-weight:400}
+body :is(.pane p,.tip,.reading section,.datafile details,.datafile details *, .controls button:last-child):not(svg){font-family:Wen!important}
+.kids{--sheet:linear-gradient(#fff8e0,#ffe6ad);--seal:#ad3826}
+.kids #levels button,.shell button,.room button,.kids #caption,.kids #cast{border-color:#93643f;box-shadow:inset 0 0 0 3px #fff6dc,0 3px #875432,0 5px 12px #25383033}
+.kids #levels button{font-size:19px;border-radius:38px 38px 20px 20px}
+.kids #caption{border-radius:22px 42px 22px 42px}.kids #caption b{letter-spacing:.12em}.kids #caption em{font-style:normal}
+.controls .preview{background:none}.controls button{border-radius:24px}.controls svg{stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+
+
+.kids .overview,.kids #file .display{background:linear-gradient(#fff4db30,#fff1d560),url(art/v06/sky.webp) center/cover}
+.kids #file .display:before{background:url(art/v06/stage.webp) center/100% 100%;height:19%;bottom:-5%;border:none;box-shadow:none}
+.display:has(.pane:not(:has(>img))):before{display:none}
+.controls button:not(:last-child){background-image:radial-gradient(ellipse at 50% 36%,#fffdf3 24%,transparent 25%),var(--sheet)}
+.controls button.chosen:not(:last-child){background-image:linear-gradient(#dc6437,#ac3929)}
+.kids #file .glass{position:relative;overflow:hidden;border-color:#ba7c27;box-shadow:0 0 0 4px #ffe5a3,0 5px 12px #603e2480;animation:light .85s}
+.kids #file .glass img.veil{position:absolute;inset:0;opacity:0;background:#9bcac4;animation:reveal .85s}
+@keyframes reveal{0%,25%{opacity:1}100%{opacity:0}}
+@keyframes light{45%{filter:brightness(1.6)}}
+.deck,.powers{display:flex;width:98%;gap:4%;justify-content:center}.deck button,.powers .chip{width:47%;padding:10px 2px;background:var(--sheet);border-radius:20px;font-size:clamp(13px,1.3vw,20px)}
+.deck b{display:block!important;width:auto!important;color:var(--seal)!important;font-size:1.2em}
+.deck svg,.escape{display:block;height:17vh!important;width:90%!important;margin:6px auto;animation:appear .35s}
+.escape{position:relative}.escape svg{opacity:.18}.kids #file .escape img{position:absolute;inset:0;transition:transform .55s}
+.gone .escape img{transform:translate(27%,-12%) scale(.65)}.gone .escape svg{opacity:.55}
+.powers .chip{flex-direction:column}.powers svg{width:9vh;height:9vh}
+.vista{position:relative;background:url(art/v06/sky.webp) center/cover;width:90%;height:26vh;border-radius:50% 50% 16px 16px;overflow:hidden;outline:3px solid #be8741}
+.kids #file .vista img{position:absolute;bottom:-4%;left:2%;width:70%;object-position:bottom}.kids #file .vista img+img{left:57%;width:52%;height:77%}
+.kids #file .branch span svg{background:none;border:none;border-radius:0;aspect-ratio:auto;width:clamp(60px,8vw,115px);stroke-width:3}
+.branch span{padding:0}.branches:before{top:27%;bottom:17%}
+.pane p,.pane h3,.pane>span,.branch,.rootPerson{text-shadow:0 0 6px white,0 0 8px white}
+.kids #cast img,.token img{background:#fff2ca}
+@media(max-width:760px){.kids #levels button{font-size:15px}.deck svg,.escape{height:12vh!important}.vista{height:16vh}.kids #caption b{letter-spacing:0}}
+
+.kids #file .display:has(.pane:not(:has(>img))):before{display:none}
+.powers svg{animation:rise .7s ease-out}.powers .chip:nth-child(2) svg{animation-delay:.17s}
+@keyframes rise{from{transform:translateY(20%) rotate(-14deg);opacity:.3}to{transform:none;opacity:1}}
+.kids #file .pane>img{filter:drop-shadow(0 3px 2px #55391f44)}
+.kids #cast img,.kids #marks .token img{object-fit:contain;aspect-ratio:1}
+

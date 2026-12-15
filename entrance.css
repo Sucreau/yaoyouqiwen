@@ -1,0 +1,21 @@
+#entrance{
+ position:fixed;inset:0;z-index:1000;width:100%;height:100%;margin:0;padding:0;
+ border:0;border-radius:0;box-shadow:none;transform:none;cursor:pointer;
+ background:#f4ebdd url(assets/overview/paper_v01.webp) center/100% 100%;
+ display:grid;place-items:center;touch-action:manipulation;
+}
+#entrance .wordmark{position:relative;width:min(65vw,124vh,1120px)}
+#entrance img{display:block;width:100%;height:auto;user-select:none}
+#entrance .invitation{position:absolute;top:calc(100% + 5vh);left:0;width:100%;color:#204e39;
+ font:clamp(17px,1.55vw,26px) Wen;letter-spacing:.18em;text-align:center;
+ text-shadow:0 0 6px #fff6dc,0 0 12px #fff6dc;animation:beckon 3.8s ease-in-out infinite}
+@keyframes beckon{0%,100%{transform:translateY(4px)}50%{transform:translateY(-5px)}}
+@media(orientation:portrait){#entrance .wordmark{width:88vw}}
+@media(prefers-reduced-motion:reduce){#entrance .invitation{animation:none}}
+body:has(#entrance:not(.entering))>:not(#entrance){visibility:hidden}
+@media(max-aspect-ratio:4/5){
+ #entrance,.painted #stage.overview{background-image:none;overflow:hidden}
+ #entrance::before,.painted #stage.overview::before{pointer-events:none;content:"";position:absolute;left:50%;top:50%;width:100dvh;height:100vw;
+ transform:translate(-50%,-50%) rotate(90deg);background:url(assets/overview/paper_v01.webp) center/100% 100%}
+}
+

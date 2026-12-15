@@ -1,0 +1,60 @@
+.painted #stage{--paper:var(--light);--sheet:linear-gradient(#fffdf3,var(--light));--cream:var(--light);--gold:var(--mid);--seal:var(--deep);--ink:#202d2b;--green:var(--deep);--red:var(--deep);--shadow:inset 0 0 0 3px #ffffffaa,0 3px var(--deep),0 6px 12px #16293130}
+.painted #stage :is(#caption,#levels button,.shell button,.tray,#cast,#file,.room button,.isleTitle,.strip,.total,#filters){
+ background:var(--sheet);border-color:var(--deep);box-shadow:var(--shadow);color:var(--deep)}
+.painted #stage :is(#levels .on,.route .here,.controls button.chosen,.shell button.chosen,#file>button,.display>h2,#caption em){
+ background:var(--deep);color:white;border-color:var(--mid);box-shadow:0 0 0 3px var(--deep),inset 0 0 0 2px var(--light),0 4px var(--deep)}
+.painted #stage :focus-visible{outline:4px solid var(--deep);outline-offset:5px;box-shadow:0 0 0 5px white}
+.painted #stage .route:before{border-color:var(--deep)}
+.painted #stage .display{background:var(--far) center/100% 100%,var(--sky) center/cover}
+.painted #file .display:before{background:var(--stage) center/100% 100%;bottom:-6%}
+.painted #file .display:after{background:linear-gradient(135deg,var(--deep) 7%,var(--mid) 8%,var(--deep) 12%,transparent 12.5%),linear-gradient(-135deg,var(--deep) 7%,var(--mid) 8%,var(--deep) 12%,transparent 12.5%)}
+.painted #file .display>h2{z-index:1}
+.painted #file .controls button{font-family:Han!important;font-weight:650}
+.painted #file .controls button:last-child{font-family:Wen!important}
+.painted .controls .preview{background:radial-gradient(circle,#fff9e5 38%,transparent 39%)}
+.painted #stage.overview{background:#f4ebdd url(assets/overview/paper_v01.webp) center/100% 100%}
+.painted .overview #scene{visibility:hidden}
+.painted #stage .isleTitle{border-left:8px solid var(--chapter)}
+.painted #stage .choices span,.painted #stage .chip{color:#214c48;background:#fff9ed;border-radius:14px}
+.painted #stage .tree{--seal:#ad3826;color:#273f3c}
+.painted #file .pane:not(:has(>img)){background:#fffdf0af}
+.painted #file .glass{border-color:var(--deep);background:radial-gradient(white,#dbebe7);box-shadow:0 0 0 4px var(--mid)}
+.painted #file .glass img:not(.veil){width:80%;height:80%;position:absolute}
+.painted #file .vista{background-size:cover;background-position:center;outline-color:var(--mid)}
+.painted #file .props img{display:inline-block;width:65px;height:65px}
+.painted #file .datafile,.painted #file .reading{background:#fffdf3}
+.painted #stage .pending,.painted #stage .unknown,.painted #stage .token.unknown b{color:#656973}
+.painted #stage .branch span{color:#ad3826}
+.painted #stage #marks .token img,.painted #stage #cast img{background:#fff9e9}
+.painted #stage:not(.overview) #marks button img{width:auto;height:clamp(82px,16vh,182px);max-width:22vw;aspect-ratio:auto;object-fit:contain;background:none;border:none;border-radius:0;outline:none}
+.painted #stage:not(.overview) #marks strong{border-color:var(--deep);font-size:clamp(14px,1.35vw,20px)}
+.painted #stage:not(.overview) #marks .core strong,.painted #stage:not(.overview) #marks i{background:var(--deep)}
+@media(max-width:760px){.painted #stage:not(.overview) #marks button img{height:10vh;max-width:38vw}.painted #stage:not(.overview) #marks strong{font-size:12px}}
+
+.places{display:flex;gap:5px;align-items:center;justify-content:center;width:98%}.places figure{min-width:0;margin:0;flex:1}.painted #file .places img{width:100%;height:auto;max-height:28vh;object-fit:contain;border-radius:14px}
+.places figcaption{font:16px Han;color:var(--deep);background:var(--light);border-radius:12px}
+.unresolved{position:absolute;right:12%;color:#656973}
+.painted #stage .room .controls button:not(.chosen){background:var(--sheet)}
+.painted #stage .display>h2{font-family:Xiao!important}
+.painted #stage .room .powers svg{stroke:none}
+.painted #stage .tip img{background:#fff4db}
+.painted #stage .route .here,.painted #stage #levels .on{border:3px solid var(--mid)}
+.painted #stage .glass .veil{background:#eee9dc}
+@media(max-width:760px){.places figcaption{font-size:12px}.painted #file .places img{max-height:16vh}}
+
+.painted #stage:not(.overview) #marks button img{height:clamp(86px,20vh,222px);filter:drop-shadow(1px 1px 2px #fff5d9)}
+.painted #stage:not(.overview) #marks button strong{margin-top:0}
+.painted #stage #marks .token img{object-fit:contain}
+.painted #stage .room .preview svg{stroke:#273f3a;stroke-width:1.7}
+.painted #stage .room .preview{background:radial-gradient(circle,#fffdf1 36%,var(--mid) 37%,var(--light) 39%,transparent 40%)}
+@media(max-width:760px){.painted #stage:not(.overview) #marks button img{height:11vh}}
+
+.painted #file .controls .preview img{position:static;float:none;width:100%;height:100%;min-height:0;object-fit:contain;background:none;outline:none;border:0;margin:0}
+.painted #stage #file .preview{display:block;background:none}
+.painted #stage:not(.overview) #marks button:before{content:"";position:absolute;bottom:13%;left:-7%;width:114%;height:18%;background:var(--stage) center/100% 100%;z-index:-1}
+.painted #stage #file .glass{background:radial-gradient(#fffdf3,#99bdbd)}
+.painted #file .glass img:not(.veil){filter:drop-shadow(0 1px 3px #183d3b66)}
+.painted #stage #file .display:has(.pane:not(:has(>img))):before{display:none}
+.painted #stage #cast b{background:#fffdf5}
+.painted #stage .tray button.chosen span{background:#fff9ed}
+.painted #stage .token.hit{outline-color:#ad3822}

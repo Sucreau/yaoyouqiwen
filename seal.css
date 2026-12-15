@@ -1,0 +1,90 @@
+
+.painted #stage .finder.medallion .tray{background:none;border:none;box-shadow:none}
+.painted #stage .finder.medallion .roundTag{background:var(--tagInk);color:#fff0ce;border:3px double #ffe5b8;box-shadow:0 2px #654b37}
+.finderDisk{width:clamp(128px,12vw,176px)}
+.boneStamp .sealWheel .sector text{fill:#ffedca;font:13px Han!important;text-anchor:middle;stroke:none}
+.painted #stage .finderCaption,.painted #stage .fanPage button,.painted #stage .sealStatus button{min-height:40px}
+.painted #stage .roundTag:focus-visible,.sector:focus-visible{outline:none;filter:brightness(1.25)}
+@media(max-width:760px){.finderDisk{width:111px}.finder.medallion{right:1%;width:204px}
+.finder.medallion:not(.openFan){width:128px}.finder.medallion .fanPage{margin-top:9px}
+.boneRoom:has(.reading) .boneStamp,.boneRoom:has(.tree) .boneStamp,.boneRoom:has(.deck) .boneStamp{display:flex!important}
+.kids #file .boneRoom .display{grid-column:1!important}
+.boneRoom .deck,.boneRoom .tree{flex-direction:column}.boneRoom .deck button{width:90%}.boneRoom .tree .rootPerson{margin:0}
+}
+
+.sealWheel,.sealMark{display:block;width:100%;height:auto;stroke:none;fill:none;overflow:visible}.sealWheel *{pointer-events:none}.sealWheel .sector,.sealWheel .sector *{pointer-events:auto;cursor:pointer}
+.sector:hover>g>path:first-child,.sector:focus-visible>g>path:first-child,.sector.unfold>g>path:first-child{stroke:#ffd08c;stroke-width:4}.sector.current>g>path:first-child{stroke:#fff4d6;stroke-width:4}
+.sector.current>g>g:last-child{animation:impress .32s ease-out}@keyframes impress{from{opacity:.25;scale:.88}to{opacity:1;scale:1}}
+.kids #file .boneRoom{grid-template-rows:minmax(0,1fr) 105px}.kids #file .boneRoom .display{grid-row:span 2}
+.kids #file .boneRoom .controls{margin:0 5% 3%;grid-column:2;grid-row:2;grid-template-columns:repeat(4,1fr);grid-template-rows:48px 40px;gap:5px}
+.kids #file .boneRoom .controls button{min-width:0;min-height:40px;font:16px Han;border-radius:14px;padding:0}
+.boneRoom .controls .preview{display:none!important}.boneRoom .controls button:last-child{grid-column:span 4}
+.kids #file .boneStamp{grid-column:2;grid-row:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px 0 10px;gap:4px}
+.boneStamp .sealWheel{min-height:0;width:90%;flex:1}.stampName{font:24px Xiao!important;letter-spacing:.15em;color:var(--deep)}.stampKey{font:15px Wen!important}.stampKey span{color:#626768}
+.finder.medallion{width:224px;max-width:52vw;top:calc(3% + 104px);pointer-events:none}
+.finder.medallion .tray{pointer-events:none;position:relative;inset:auto;padding:0;max-height:none;width:100%;overflow:visible;display:flex;flex-direction:column;align-items:center}
+.medallion .finderDisk,.medallion button,.medallion .fanPage,.medallion .sealStatus{pointer-events:auto}
+.finderDisk .sealWheel{transform:rotate(var(--turn,0));transition:transform .33s}
+.wheelWord{font:18px Han!important;fill:#fff3cf;pointer-events:none!important;text-anchor:middle}
+.painted #stage .finderCaption{font-size:16px;padding:0 14px;margin-top:-4px;z-index:1}
+.medallion.openFan .finderCaption{order:-1;margin-bottom:2px}
+.fanArc{position:relative;width:100%;height:102px;margin-top:-27px}
+.painted #stage .roundTag{position:absolute;left:50%;top:0;translate:-50% -50%;transform:translate(var(--dx),var(--dy));width:58px;height:58px;min-height:0;border-radius:50%;display:grid;place-content:center;justify-items:center;padding:1px;gap:0;font:13px Han;animation:fanOut .2s}
+@keyframes fanOut{from{opacity:.1;transform:translate(0,0) scale(.65)}}
+.roundTag .sealMark{width:31px}.roundTag[aria-pressed=true]{outline:3px solid #ad3822;outline-offset:2px}
+.fanPage,.sealStatus{background:var(--light);border:1px solid var(--deep);border-radius:18px;padding:3px 8px;margin-top:5px;font-size:14px;text-align:center}
+.painted #stage .fanPage button,.painted #stage .sealStatus button{font-size:14px;padding:3px 10px;margin:2px}
+.sealStatus small{display:block;position:static;transform:none;color:var(--deep);background:none;font:15px Han}
+.kids #stage:has(.medallion:not(.openFan)) #cast{visibility:visible}
+@media(max-width:760px){.finder.medallion{top:calc(3% + 76px)}
+.kids #file .boneRoom{grid-template-columns:1fr 1fr;grid-template-rows:1fr 100px}
+.kids #file .boneRoom .display{grid-column:1;grid-row:1}
+.kids #file .boneRoom .controls{grid-column:span 2;grid-row:2}
+.boneStamp .sealWheel{flex:none}.stampName{font-size:19px!important}.stampKey{font-size:12px!important}.stampKey span{display:block}}
+@media(prefers-reduced-motion:reduce){.sealWheel,.roundTag{transition:none!important;animation:none!important}}
+
+
+.painted #stage .finder.medallion .tray{background:transparent!important;box-shadow:none!important;border:0!important}
+.painted #stage .finder.medallion .roundTag{background:var(--tagInk)!important;color:#fff1cf!important;border-color:#e2c993!important}
+.boneStamp .sector text{paint-order:stroke;stroke:#39584c!important;stroke-width:2px;font-size:12px!important}
+.sector:focus-visible>g>path:first-child{stroke:white;stroke-width:5}
+
+
+/* V0.2. Upright stamp cartouches share the same outer band on both seals. */
+body .sealWheel .sector text.rimWord,.boneStamp .sealWheel .sector text.rimWord{
+ font:22px Xiao!important;fill:#fff0cf;stroke:none!important;paint-order:normal;pointer-events:none
+}
+.kids #file .boneRoom .controls button{font-family:Han!important}
+.kids #stage .finder.medallion,.kids #stage .finder.medallion .tray{
+ position:absolute;inset:0;width:auto;max-width:none;height:auto;display:block;pointer-events:none
+}
+.medallion .finderDisk,.medallion .petalLayer,.medallion .finderCaption,.medallion .sealStatus{
+ position:absolute;left:var(--cx);top:var(--cy);margin:0;transition:left .34s ease-in-out,top .34s ease-in-out
+}
+.medallion .finderDisk{width:var(--disc);height:var(--disc);transform:translate(-50%,-50%);transition:left .34s ease-in-out,top .34s ease-in-out,width .34s ease-in-out,height .34s ease-in-out;cursor:pointer}
+.finderDisk .sealWheel{transform:none}
+.medallion .petalLayer{width:0;height:0;pointer-events:none}
+.painted #stage .medallion .finderCaption{margin:0;white-space:nowrap;translate:-50% 0;transform:translateY(calc(var(--disc)/2 - 2px));min-height:36px;transition:left .34s,top .34s,transform .34s}
+.medallion.openFan .finderCaption{z-index:2}
+.medallion .sealStatus{width:max-content;translate:-50% 0;transform:translateY(calc(var(--disc)/2 + 36px));padding:3px}
+.painted #stage .medallion .roundTag{
+ left:0;top:0;width:var(--tag);height:var(--tag);translate:-50% -50%;transform:translate(var(--x),var(--y));animation:bloom .28s ease-out var(--delay) backwards
+}
+.painted #stage .medallion .roundTag.retiring{
+ pointer-events:none;animation:fold .29s ease-in both
+}
+@keyframes bloom{from{transform:translate(var(--fromX),var(--fromY)) scale(.28);opacity:0}}
+@keyframes fold{to{transform:translate(var(--fromX),var(--fromY)) scale(.25);opacity:0}}
+@media(max-width:760px){.medallion .roundTag .sealMark{width:24px}.medallion .sealStatus button{padding:2px!important;font-size:12px!important}}
+@media(prefers-reduced-motion:reduce){.medallion *{transition:none!important;animation:none!important}}
+
+
+.painted #stage .medallion .finderCaption{width:auto}
+.medallion.openFan .finderCaption{left:calc(100% - 70px);top:calc(3% + 102px);transform:none}
+@media(max-width:760px){.medallion.openFan .finderCaption{top:calc(3% + 80px);left:calc(100% - 54px)}}
+@media(prefers-reduced-motion:reduce){.roundTag.retiring{visibility:hidden}}
+
+
+.sealWheel .sector:focus{outline:none}
+.sealWheel .sector:focus-visible>g>path:first-child{stroke:#fff3cf;stroke-width:5}
+

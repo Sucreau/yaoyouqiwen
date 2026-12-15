@@ -1,0 +1,73 @@
+.kids #file .westDossier>*{min-width:0}
+.kids #file .westDossier :is(button,small){position:static}
+.kids #file .westDossier small{background:none;box-shadow:none;color:inherit;display:block}
+.kids #file .westDossier img{float:none;outline:none;border:none;margin:0;background:none;border-radius:0;object-fit:contain}
+.kids #file .westPortrait>img{position:absolute;bottom:6%;left:4%;width:92%;height:83%;object-position:center bottom}
+.kids #file .westPortrait.mirrorMode>img{bottom:39%;height:48%}
+.kids #file .westForm{margin:15% auto auto;font:24px Xiao}
+.kids #file .westPanel{position:absolute;inset:14% 4% 4%;overflow:auto;overscroll-behavior:contain;background:#fff9ebf5;color:#253a31;text-align:left;border-radius:16px;padding:16px;font:17px/1.55 Han;z-index:2}
+.kids #file .mirrorMode .westPanel{top:63%}
+.westPanel h3,.westPanel p{margin:6px 0}.westPanel summary{cursor:pointer}
+.westMembers,.westBadges,.westPlaces,.westEdge{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.westMembers{width:94%;justify-content:safe center;flex-wrap:nowrap;overflow:auto;padding:2px 0 5px;flex:none}
+.kids #file .westMembers button{display:flex;align-items:center;white-space:nowrap;gap:4px;font:15px Han;padding:3px 9px;min-height:34px;border:1px solid var(--deep);border-radius:18px;background:var(--light);color:var(--deep)}
+.kids #file .westMembers img{order:-1;width:25px;height:25px}
+.kids #file .westDossier button[aria-pressed=true]{background:var(--deep);color:white}
+.westBadges div{display:grid;justify-items:center}.kids #file .westBadges img{width:48px;height:48px}
+.kids #file .westPlaces img{width:130px;height:92px}
+.kids #file .westEdge b{width:auto}
+.kids #file .westDossier .sealWheel{height:0;flex:1;min-height:0;width:95%}
+.westDossier .stampKey{max-width:96%;overflow:auto;max-height:42px}
+@media(max-width:700px) and (orientation:portrait){
+.kids #stage #file.westRoom{width:96%;height:92%;top:50%;max-height:none;padding:6px}
+.kids #file .westDossier.boneRoom{grid-template-columns:100%;grid-template-rows:42% minmax(0,1fr) 94px}
+.kids #file .westDossier .display{grid-row:1}
+.kids #file .westDossier .boneStamp{grid-area:2/1;padding:2px}
+.kids #file .westDossier .controls{grid-area:3/1;margin:0}
+.kids #file .westDossier .controls button{font-size:14px}
+.kids #file .westPortrait h2{font-size:18px;padding:2px}
+}
+.kids #file .westMorph{display:flex;align-items:center;background:#fff3ce;border:1px solid var(--deep);border-radius:12px}.kids #file .westMorph img{height:70px;width:66px;object-fit:contain}.westDossier details{padding:8px 0}
+.kids #stage #file.westRoom{z-index:15}
+.kids #stage #file .westMembers button[aria-pressed=true]{background:var(--deep)!important;color:white!important}
+@media(max-width:700px){
+.kids #stage #file.westRoom>button{top:2px;right:2px}
+}
+.westMembers{position:relative}.kids #stage #file .westDossier .sector.current:focus{outline:none!important}
+.kids #stage #file .westPanel.illustrated{inset:9% 0 4%;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:12px;background:#fffdf0bd;color:var(--deep);border-radius:0;text-align:center;z-index:1;font:clamp(15px,1.4vw,20px) Han;container-type:size}
+.westPortrait h2,.westPortrait:after{z-index:2}
+.illustrated>*{flex:none}
+.kids #stage #file .illustrated .glass{position:relative;width:min(62cqh,75cqw);font:26px Xiao;display:flex;align-items:center;justify-content:center}
+.kids #file .illustrated .glass>img{inset:10%}
+.illustrated h3{font:clamp(18px,5cqh,28px) Xiao}
+.powerCards{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;width:100%}
+.kids #stage #file .powerCards button{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px;gap:6px;width:47%;font:inherit;border-radius:20px}
+.powerCards strong{font-size:1.14em}
+.kids #stage #file .powerCards :is(svg,img,.escape){height:min(31cqh,140px)!important;width:95%!important;margin:0}
+.kids #stage #file .powerCards .escape img{height:100%!important;position:absolute;inset:0}
+.illustrated p{font:1em Wen}
+.kids #stage #file .homeScene:before{display:none}
+.kids #stage #file .homeScene .illustrated{background:transparent;justify-content:flex-end;inset:12% 0 0}
+.placeCaption{background:#fffae9f2;padding:10px 18px;border:2px solid var(--deep);border-radius:16px;max-height:34%;overflow:auto;font:17px Wen}
+.placeCaption strong{font:24px Xiao}
+.placeRow{display:flex;gap:5px;flex-wrap:wrap}.placeRow button{padding:6px 10px}
+.kinGraph,.kinRow{display:flex;align-items:center;justify-content:center}
+.kinGraph{width:min(100%,370px);color:#243f3b}
+.kinGraph>div:first-child,.kinRow>div{width:30%;overflow-wrap:anywhere}
+.kinGraph>div:last-child{width:70%;position:relative}
+.kinGraph>div:last-child:before{content:'';position:absolute;left:0;top:50%;width:12%;border-top:2px solid var(--deep)}
+.kinRow{position:relative;padding:10px 0 10px 12%}
+.kinRow:before{content:'';position:absolute;left:12%;border-left:2px solid var(--deep);inset-block:0}
+.kinRow:first-child:before{top:50%}.kinRow:last-child:before{bottom:50%}
+.kinRow span{width:56%;margin-top:-1.3em;text-shadow:0 0 4px white}
+.kinRow svg{display:block;width:100%}
+.westFace{display:grid;place-items:center;width:min(20cqh,20cqw,84px);aspect-ratio:1;border-radius:50%;margin:0 auto 3px;background:#fff1ce;border:3px solid #c68d41;overflow:hidden}
+.kids #stage #file .westFace img{width:100%;height:100%;object-fit:contain}
+@media(max-width:700px){.kids #stage #file .westPanel.illustrated{padding:8px;gap:5px;inset:13% 0 2%}.powerCards{gap:6px}.placeCaption{max-height:50%}}
+.kids #stage #file .illustrated .glass{animation:appear .32s}
+.kids #stage #file .illustrated h3{font:clamp(20px,6cqh,28px) Xiao}
+.kids #stage #file .placeCaption{padding:9px 18px;border:2px solid var(--deep)}
+.kids #stage #file .placeCaption strong{display:block;text-align:center;width:auto;color:var(--deep);font:23px Xiao}
+.kids #stage #file .westFace{border:3px solid #c68d41;margin:0 auto 3px}
+.kids #stage #file .kinRow{padding:9px 0 9px 12%;justify-content:flex-start}
+.kids #stage #file .kinRow>div{width:44%}

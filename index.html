@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>妖有其纹 · 《西游记》妖怪谱系交互可视化设计</title><link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="kids.css"><link rel="stylesheet" href="stage.css"><link rel="stylesheet" href="palette.css"><link rel="stylesheet" href="seal.css"><link rel="stylesheet" href="entrance.css"><body class="kids">
+<button id="entrance" type="button"><span class="wordmark"><img src="assets/ui/title-logo.webp" alt="妖有其纹" draggable="false" fetchpriority="high"><span class="invitation">点击任意位置进入</span></span></button><header><strong><img src="art/m18.webp">妖有其纹<span> · 西行</span></strong><nav id="modes"></nav><button id="reset">↺ 重置视角</button></header>
+<main id="stage"><canvas id="scene"></canvas><section id="caption"></section><aside id="levels"></aside><div id="marks"></div><article id="file" hidden></article><small id="hint"></small><div id="cast" hidden></div></main>
+<footer><div>取经旅程 <b id="percent"></b></div><section id="track"><input aria-label="旅程位置" id="slider" type="range" min="0" max="4" step=".001" value="0"><div id="stops"></div></section><button id="prev" aria-label="上一章">‹</button><button id="next" aria-label="下一章">›</button></footer>
+<script src="data.js"></script><script src="app.js"></script><script src="space-data.js"></script><script src="masks.js"></script><script src="artwork.js"></script><script src="west-world.js"></script><script src="west-masks.js"></script><script src="records.js"></script><script src="space.js"></script><script src="encoding.js"></script><script src="fixtures.js"></script><script src="妖纹V2/data/source.js"></script><script src="妖纹V2/data/subjects.js"></script><script src="妖纹V2/render/travel-data.js"></script><script src="observe.js"></script><script src="patterns.js"></script><script src="seal.js"></script><script src="kids.js"></script><link rel="stylesheet" href="west-room.css"><script src="妖纹实验室/motifs.js"></script><script src="妖纹实验室/cores.js"></script><script src="personal-seals.js"></script><script src="west-room.js"></script><link rel="stylesheet" href="travel-speech.css"><script src="travel-speech.js"></script><script>
+range(0);
+const entry=document.getElementById('entrance');
+stage.inert=true;
+entry.onclick=async function(){
+ this.onclick=null;
+ range(0);
+ this.classList.add('entering');
+ try{
+   if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+     const fade=(el,duration)=>el.animate([{opacity:1},{opacity:0}],{
+       duration,easing:'ease-in-out',fill:'forwards'
+     }).finished;
+     await fade(this.querySelector('.wordmark'),800);
+     // Identical paper below the cover keeps the border still during the reveal.
+     await fade(this,900);
+   }
+ }finally{
+   this.remove();
+   stage.inert=false;
+ }
+};</script></body></html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
